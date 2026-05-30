@@ -1,0 +1,106 @@
+Implement concepts:
+
+### Core Agent Loop
+
+* `agent_loop` — main execution loop coordinating the agent.
+
+### Tooling & Actions
+
+* `tool_system` — tool registration, discovery, and execution.
+* `skill_system` — reusable skills/capabilities.
+* `skill_creation_loop` — creating new skills dynamically.
+* `skill_evolution` — improving skills over time.
+* `subagent_delegation` — delegating work to specialized agents.
+
+### Prompting & Context
+
+* `session_store` — session persistence.
+* `prompt_builder` — prompt construction.
+* `context_compression` — summarizing/compressing context.
+* `memory_system` — long-term and short-term memory management.
+
+### Permissions & Configuration
+
+* `permission_system` — access control and authorization.
+* `configuration_system` — runtime settings and configuration.
+
+### Architecture & Infrastructure
+
+* `gateway_architecture` — request routing and orchestration layer.
+* `platform_adapters` — integrations with external platforms.
+* `terminal_backends` — terminal execution environments.
+
+### Scheduling & Execution
+
+* `scheduled_tasks` — cron-like or deferred jobs.
+* `mcp` — likely Model Context Protocol integration.
+
+### Browser, Voice, and Interfaces
+
+* `browser_automation` — web interaction and automation.
+* `voice_vision` — multimodal capabilities (audio + visual).
+* `cli_and_web_interface` — user-facing interfaces.
+
+### Monitoring & Review
+
+* `background_review` — asynchronous review/quality checking.
+* `trajectory_and_rl` — reinforcement learning from trajectories.
+
+### Learning & Evaluation
+
+* `hook_system` — event-driven extensibility.
+* `evaluation_system` — testing, benchmarking, scoring.
+* `optimization_and_deploy` — performance tuning and deployment.
+
+---
+
+### Higher-Level Architecture Categories
+
+1. **Agent Control Layer**
+
+   * agent_loop
+   * subagent_delegation
+   * trajectory_and_rl
+
+2. **Reasoning & Memory Layer**
+
+   * prompt_builder
+   * context_compression
+   * memory_system
+   * session_store
+
+3. **Capability Layer**
+
+   * tool_system
+   * skill_system
+   * skill_creation_loop
+   * skill_evolution
+
+4. **Execution Layer**
+
+   * terminal_backends
+   * browser_automation
+   * mcp
+
+5. **Interface Layer**
+
+   * cli_and_web_interface
+   * voice_vision
+
+6. **Governance Layer**
+
+   * permission_system
+   * configuration_system
+
+7. **Infrastructure Layer**
+
+   * gateway_architecture
+   * platform_adapters
+   * scheduled_tasks
+
+8. **Quality & Improvement Layer**
+
+   * background_review
+   * evaluation_system
+   * optimization_and_deploy
+

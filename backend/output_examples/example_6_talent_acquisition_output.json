@@ -1,0 +1,49 @@
+{
+  "trace_id": "run_31712a5e5786",
+  "run_id": "run_caf7b1b7fe29",
+  "status": "completed",
+  "workstream": "talent_acquisition",
+  "result": {
+    "generated_job_description": {
+      "role": "Data Scientist",
+      "jd_type": "growth",
+      "summary": "We are hiring a Data Scientist to drive impact across the team.",
+      "responsibilities": [
+        "Own core Data Scientist deliverables and outcomes",
+        "Collaborate cross-functionally with stakeholders",
+        "Continuously improve processes and quality",
+        "5+ years of directly relevant experience (tightened criteria)"
+      ],
+      "required_skills": [
+        "Machine Learning",
+        "Statistics",
+        "Programming",
+        "Data Visualization",
+        "SQL",
+        "Critical Thinking"
+      ],
+      "nice_to_have": [],
+      "tightened": true,
+      "confidence": 0.75
+    }
+  },
+  "confidence": 0.75,
+  "limitations": [
+    "Outputs are decision-support; final people decisions remain human-led.",
+    "Skill mapping uses an O*NET subset in sample mode; production uses the full taxonomy."
+  ],
+  "agent_collaboration": {
+    "agents_invoked": [
+      "JobDescriptionGeneratorAgent",
+      "RiskSafetyAgent",
+      "ReporterAgent"
+    ],
+    "feedback_loops": 0,
+    "retries": 0,
+    "fallback_used": false,
+    "approvals": 1,
+    "unsupported_claims_removed": 0
+  },
+  "tokens_used": 322,
+  "tokens_saved": 0
+}

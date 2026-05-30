@@ -1,0 +1,37 @@
+{
+  "use_case_id": "9",
+  "solution_name": "Ascend — Autonomous HR Workforce Intelligence Platform",
+  "domain": "HR / People",
+  "description": "Config-driven multi-agent HR platform. Flagship Workforce Intelligence workstream (resume -> O*NET skill map -> skill gap -> job match -> career path -> retention) plus 15 enterprise HR workstreams on a generic workflow engine, with H-MEM memory, Markovian reasoning, and a World Model.",
+  "agents": [
+    {"name": "PlannerAgent", "role": "Decomposes the request and delegates subtasks."},
+    {"name": "ResumeAnalyzerAgent", "role": "Extracts a structured profile and maps skills to O*NET; infers latent skills."},
+    {"name": "SkillGapAgent", "role": "Compares the profile against target-role O*NET requirements."},
+    {"name": "JobMatcherAgent", "role": "Ranks occupations by embedding fit and requirement coverage."},
+    {"name": "CareerAdvisorAgent", "role": "Builds a development pathway via the Markovian bounded-context engine."},
+    {"name": "RetentionAgent", "role": "Flags retention-risk signals and internal-mobility options (decision-support)."},
+    {"name": "EvaluatorAgent", "role": "Critiques upstream outputs and can send work back for revision."},
+    {"name": "RiskSafetyAgent", "role": "Responsible-AI fairness + grounding guard; removes unsupported claims."},
+    {"name": "ReporterAgent", "role": "Synthesizes the final evidence-backed report with confidence and limitations."},
+    {"name": "RoleProfilerAgent", "role": "Ingests a formal job description into responsibilities and required skills (BRD FR-01)."},
+    {"name": "WorkActivityAnalyzerAgent", "role": "Extracts actual recurring tasks from work activity: email/Teams/Jira/ServiceNow (FR-02)."},
+    {"name": "RoleRealityComparatorAgent", "role": "Reconciles formal JD vs actual work into a consolidated role profile (FR-03/04)."},
+    {"name": "AgentShelfMatcherAgent", "role": "Maps consolidated tasks to available agents on the agent shelf (FR-12/13/14)."},
+    {"name": "AgentificationScorerAgent", "role": "Scores % automatable / agent-supported / manual + unsupported tasks (FR-15/17)."}
+  ],
+  "workstreams": [
+    "workforce_intelligence (flagship)", "agentification (BRD Journey 1)", "candidate_screening",
+    "interview_coordination", "onboarding", "help_desk", "leave_attendance", "payroll",
+    "benefits", "performance", "learning_development", "workforce_planning", "compliance",
+    "engagement", "offboarding", "analytics", "talent_marketplace"
+  ],
+  "tools_used": [
+    "fastapi", "sqlmodel", "openai-sdk", "compass-api", "onet-ontology",
+    "text-embedding-3-large", "local-embedding-fallback", "pypdf", "python-docx"
+  ],
+  "engines": ["H-MEM (hierarchical memory)", "Markovian (bounded-context reasoning)", "World Model (shared grounded state)"],
+  "data_sources": ["https://www.onetcenter.org/database.html", "/data/onet_sample.json"],
+  "models": {"fast": "gpt-4.1", "reasoning": "gpt-4.1", "embedding": "text-embedding-3-large"},
+  "execution": {"endpoint": "POST /run", "port": 8000, "ui_port": 8001, "sample_mode": true},
+  "output_type": "json"
+}

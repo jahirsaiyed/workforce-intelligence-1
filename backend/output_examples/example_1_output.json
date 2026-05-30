@@ -1,0 +1,309 @@
+{
+  "trace_id": "run_9a5d90a9d925",
+  "run_id": "run_da5dbe40c41d",
+  "status": "completed",
+  "workstream": "workforce_intelligence",
+  "result": {
+    "candidate_profile": {
+      "candidate_id": "ent_f23c04a15142ae10",
+      "name": "Jane Doe",
+      "headline": "",
+      "contact_redacted": true,
+      "skills": [
+        {
+          "name": "Cloud Computing",
+          "onet_id": "Cloud Computing",
+          "onet_name": "Cloud Computing",
+          "proficiency": 3,
+          "inferred": false,
+          "evidence": "stated on resume"
+        },
+        {
+          "name": "Data Visualization",
+          "onet_id": "Data Visualization",
+          "onet_name": "Data Visualization",
+          "proficiency": 3,
+          "inferred": false,
+          "evidence": "stated on resume"
+        },
+        {
+          "name": "Machine Learning",
+          "onet_id": "Machine Learning",
+          "onet_name": "Machine Learning",
+          "proficiency": 3,
+          "inferred": false,
+          "evidence": "stated on resume"
+        },
+        {
+          "name": "Python",
+          "onet_id": null,
+          "onet_name": null,
+          "proficiency": 3,
+          "inferred": false,
+          "evidence": "stated on resume"
+        },
+        {
+          "name": "Sql",
+          "onet_id": "SQL",
+          "onet_name": "SQL",
+          "proficiency": 3,
+          "inferred": false,
+          "evidence": "stated on resume"
+        },
+        {
+          "name": "Statistics",
+          "onet_id": "Statistics",
+          "onet_name": "Statistics",
+          "proficiency": 3,
+          "inferred": false,
+          "evidence": "stated on resume"
+        },
+        {
+          "name": "Linux",
+          "onet_id": "Excel",
+          "onet_name": "Excel",
+          "proficiency": 2,
+          "inferred": true,
+          "evidence": "inferred from Cloud Computing"
+        },
+        {
+          "name": "Networking",
+          "onet_id": "Networking",
+          "onet_name": "Networking",
+          "proficiency": 2,
+          "inferred": true,
+          "evidence": "inferred from Cloud Computing"
+        },
+        {
+          "name": "Communication",
+          "onet_id": "Communication",
+          "onet_name": "Communication",
+          "proficiency": 2,
+          "inferred": true,
+          "evidence": "inferred from Data Visualization"
+        },
+        {
+          "name": "Programming",
+          "onet_id": "Programming",
+          "onet_name": "Programming",
+          "proficiency": 2,
+          "inferred": true,
+          "evidence": "inferred from Machine Learning"
+        }
+      ],
+      "experience": [],
+      "education": [
+        "Education: M.S. Computer Science, State University."
+      ],
+      "achievements": [],
+      "years_experience": 9.0,
+      "confidence": 0.6,
+      "source": "api"
+    },
+    "skill_gap_report": {
+      "target_role": "Data Scientist",
+      "onet_occupation": "15-2051.00",
+      "matched_skills": [
+        "Machine Learning",
+        "Statistics",
+        "Programming",
+        "Data Visualization",
+        "SQL",
+        "Communication",
+        "Cloud Computing"
+      ],
+      "gaps": [
+        {
+          "skill": "Machine Learning",
+          "onet_id": null,
+          "required_level": 5,
+          "current_level": 3,
+          "gap": 2,
+          "priority": "medium"
+        },
+        {
+          "skill": "Statistics",
+          "onet_id": null,
+          "required_level": 5,
+          "current_level": 3,
+          "gap": 2,
+          "priority": "medium"
+        },
+        {
+          "skill": "Programming",
+          "onet_id": null,
+          "required_level": 4,
+          "current_level": 2,
+          "gap": 2,
+          "priority": "medium"
+        },
+        {
+          "skill": "Data Visualization",
+          "onet_id": null,
+          "required_level": 4,
+          "current_level": 3,
+          "gap": 1,
+          "priority": "low"
+        },
+        {
+          "skill": "SQL",
+          "onet_id": null,
+          "required_level": 4,
+          "current_level": 3,
+          "gap": 1,
+          "priority": "low"
+        },
+        {
+          "skill": "Critical Thinking",
+          "onet_id": null,
+          "required_level": 4,
+          "current_level": 0,
+          "gap": 4,
+          "priority": "high"
+        },
+        {
+          "skill": "Communication",
+          "onet_id": null,
+          "required_level": 3,
+          "current_level": 2,
+          "gap": 1,
+          "priority": "low"
+        }
+      ],
+      "coverage_pct": 87.5,
+      "confidence": 0.8
+    },
+    "job_match_ranking": {
+      "matches": [
+        {
+          "role": "Data Scientist",
+          "onet_id": "15-2051.00",
+          "score": 0.685,
+          "coverage_pct": 87.5,
+          "rationale": "7/8 required skills matched; semantic fit 0.56"
+        },
+        {
+          "role": "Data Analyst",
+          "onet_id": "15-1211.00",
+          "score": 0.511,
+          "coverage_pct": 62.5,
+          "rationale": "5/8 required skills matched; semantic fit 0.44"
+        },
+        {
+          "role": "Financial Analyst",
+          "onet_id": "13-2011.00",
+          "score": 0.411,
+          "coverage_pct": 50.0,
+          "rationale": "4/8 required skills matched; semantic fit 0.35"
+        },
+        {
+          "role": "Network and Cloud Engineer",
+          "onet_id": "15-1244.00",
+          "score": 0.348,
+          "coverage_pct": 50.0,
+          "rationale": "4/8 required skills matched; semantic fit 0.25"
+        },
+        {
+          "role": "Software Developer",
+          "onet_id": "15-1252.00",
+          "score": 0.243,
+          "coverage_pct": 25.0,
+          "rationale": "2/8 required skills matched; semantic fit 0.24"
+        }
+      ],
+      "confidence": 0.8
+    },
+    "career_plan": {
+      "current_role": "Current role",
+      "target_roles": [
+        "Data Scientist",
+        "Data Analyst",
+        "Financial Analyst"
+      ],
+      "pathway": [
+        "Step 1: Close highest-priority skill gaps via targeted courses",
+        "Step 2: Take a stretch assignment applying the new skills",
+        "Step 3: Seek mentorship from a senior in the target role",
+        "the candidate can progress within 12 months"
+      ],
+      "actions": [
+        {
+          "skill": "Machine Learning",
+          "action": "Targeted learning to raise Machine Learning proficiency",
+          "resource_type": "course",
+          "duration": "4-8 weeks"
+        },
+        {
+          "skill": "Statistics",
+          "action": "Targeted learning to raise Statistics proficiency",
+          "resource_type": "course",
+          "duration": "4-8 weeks"
+        },
+        {
+          "skill": "Programming",
+          "action": "Targeted learning to raise Programming proficiency",
+          "resource_type": "course",
+          "duration": "4-8 weeks"
+        },
+        {
+          "skill": "Data Visualization",
+          "action": "Targeted learning to raise Data Visualization proficiency",
+          "resource_type": "course",
+          "duration": "4-8 weeks"
+        },
+        {
+          "skill": "SQL",
+          "action": "Targeted learning to raise SQL proficiency",
+          "resource_type": "course",
+          "duration": "4-8 weeks"
+        }
+      ],
+      "horizon_months": 12,
+      "confidence": 0.78
+    },
+    "retention_insight": {
+      "risk_level": "high",
+      "risk_score": 0.55,
+      "signals": [
+        "1 high-priority skill gaps may reduce role satisfaction.",
+        "Highly experienced with many lateral matches → external-mobility flight risk."
+      ],
+      "mobility_suggestions": [
+        "Data Scientist",
+        "Data Analyst"
+      ],
+      "recommended_actions": [
+        "Discuss a personalized development plan in the next 1:1.",
+        "Offer an internal gig or stretch assignment aligned to strengths."
+      ],
+      "confidence": 0.7,
+      "fairness_note": "Decision-support only; not used for termination or any action based on protected attributes."
+    }
+  },
+  "confidence": 0.74,
+  "limitations": [
+    "Outputs are decision-support; final people decisions remain human-led.",
+    "Skill mapping uses an O*NET subset in sample mode; production uses the full taxonomy.",
+    "Resume parsed with heuristic fallback (model unavailable)."
+  ],
+  "agent_collaboration": {
+    "agents_invoked": [
+      "PlannerAgent",
+      "ResumeAnalyzerAgent",
+      "EvaluatorAgent",
+      "SkillGapAgent",
+      "JobMatcherAgent",
+      "CareerAdvisorAgent",
+      "RetentionAgent",
+      "RiskSafetyAgent",
+      "ReporterAgent"
+    ],
+    "feedback_loops": 1,
+    "retries": 2,
+    "fallback_used": true,
+    "approvals": 1,
+    "unsupported_claims_removed": 0
+  },
+  "tokens_used": 945,
+  "tokens_saved": 0
+}

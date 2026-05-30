@@ -1,0 +1,306 @@
+{
+  "trace_id": "run_ba6bfbac7cc8",
+  "run_id": "run_a00f5c8c6810",
+  "status": "completed",
+  "workstream": "workforce_intelligence",
+  "result": {
+    "candidate_profile": {
+      "candidate_id": "ent_74a1a1682c3aff1e",
+      "name": "Carlos Mendez",
+      "headline": "",
+      "contact_redacted": true,
+      "skills": [
+        {
+          "name": "Api Design",
+          "onet_id": "API Design",
+          "onet_name": "API Design",
+          "proficiency": 3,
+          "inferred": false,
+          "evidence": "stated on resume"
+        },
+        {
+          "name": "Cloud Computing",
+          "onet_id": "Cloud Computing",
+          "onet_name": "Cloud Computing",
+          "proficiency": 3,
+          "inferred": false,
+          "evidence": "stated on resume"
+        },
+        {
+          "name": "Communication",
+          "onet_id": "Communication",
+          "onet_name": "Communication",
+          "proficiency": 3,
+          "inferred": false,
+          "evidence": "stated on resume"
+        },
+        {
+          "name": "Leadership",
+          "onet_id": "Leadership",
+          "onet_name": "Leadership",
+          "proficiency": 3,
+          "inferred": false,
+          "evidence": "stated on resume"
+        },
+        {
+          "name": "Programming",
+          "onet_id": "Programming",
+          "onet_name": "Programming",
+          "proficiency": 3,
+          "inferred": false,
+          "evidence": "stated on resume"
+        },
+        {
+          "name": "Linux",
+          "onet_id": "Excel",
+          "onet_name": "Excel",
+          "proficiency": 2,
+          "inferred": true,
+          "evidence": "inferred from Cloud Computing"
+        },
+        {
+          "name": "Networking",
+          "onet_id": "Networking",
+          "onet_name": "Networking",
+          "proficiency": 2,
+          "inferred": true,
+          "evidence": "inferred from Cloud Computing"
+        },
+        {
+          "name": "People Management",
+          "onet_id": "People Management",
+          "onet_name": "People Management",
+          "proficiency": 2,
+          "inferred": true,
+          "evidence": "inferred from Leadership"
+        },
+        {
+          "name": "Problem Solving",
+          "onet_id": "Problem Solving",
+          "onet_name": "Problem Solving",
+          "proficiency": 2,
+          "inferred": true,
+          "evidence": "inferred from Programming"
+        },
+        {
+          "name": "Version Control",
+          "onet_id": "Version Control",
+          "onet_name": "Version Control",
+          "proficiency": 2,
+          "inferred": true,
+          "evidence": "inferred from Programming"
+        }
+      ],
+      "experience": [],
+      "education": [
+        "Education: B.S. Software Engineering."
+      ],
+      "achievements": [],
+      "years_experience": 11.0,
+      "confidence": 0.6,
+      "source": "api"
+    },
+    "skill_gap_report": {
+      "target_role": "Engineering Manager",
+      "onet_occupation": "11-9111.00",
+      "matched_skills": [
+        "Leadership",
+        "People Management",
+        "Programming",
+        "Communication"
+      ],
+      "gaps": [
+        {
+          "skill": "Leadership",
+          "onet_id": null,
+          "required_level": 5,
+          "current_level": 3,
+          "gap": 2,
+          "priority": "medium"
+        },
+        {
+          "skill": "People Management",
+          "onet_id": null,
+          "required_level": 5,
+          "current_level": 2,
+          "gap": 3,
+          "priority": "high"
+        },
+        {
+          "skill": "Systems Analysis",
+          "onet_id": null,
+          "required_level": 4,
+          "current_level": 0,
+          "gap": 4,
+          "priority": "high"
+        },
+        {
+          "skill": "Stakeholder Management",
+          "onet_id": null,
+          "required_level": 4,
+          "current_level": 0,
+          "gap": 4,
+          "priority": "high"
+        },
+        {
+          "skill": "Project Management",
+          "onet_id": null,
+          "required_level": 4,
+          "current_level": 0,
+          "gap": 4,
+          "priority": "high"
+        },
+        {
+          "skill": "Communication",
+          "onet_id": null,
+          "required_level": 5,
+          "current_level": 3,
+          "gap": 2,
+          "priority": "medium"
+        },
+        {
+          "skill": "Strategic Planning",
+          "onet_id": null,
+          "required_level": 4,
+          "current_level": 0,
+          "gap": 4,
+          "priority": "high"
+        }
+      ],
+      "coverage_pct": 50.0,
+      "confidence": 0.8
+    },
+    "job_match_ranking": {
+      "matches": [
+        {
+          "role": "Software Developer",
+          "onet_id": "15-1252.00",
+          "score": 0.513,
+          "coverage_pct": 62.5,
+          "rationale": "5/8 required skills matched; semantic fit 0.44"
+        },
+        {
+          "role": "Network and Cloud Engineer",
+          "onet_id": "15-1244.00",
+          "score": 0.465,
+          "coverage_pct": 62.5,
+          "rationale": "5/8 required skills matched; semantic fit 0.36"
+        },
+        {
+          "role": "Engineering Manager",
+          "onet_id": "11-9111.00",
+          "score": 0.309,
+          "coverage_pct": 50.0,
+          "rationale": "4/8 required skills matched; semantic fit 0.18"
+        },
+        {
+          "role": "Data Scientist",
+          "onet_id": "15-2051.00",
+          "score": 0.284,
+          "coverage_pct": 37.5,
+          "rationale": "3/8 required skills matched; semantic fit 0.22"
+        },
+        {
+          "role": "Data Analyst",
+          "onet_id": "15-1211.00",
+          "score": 0.202,
+          "coverage_pct": 25.0,
+          "rationale": "2/8 required skills matched; semantic fit 0.17"
+        }
+      ],
+      "confidence": 0.8
+    },
+    "career_plan": {
+      "current_role": "Current role",
+      "target_roles": [
+        "Software Developer",
+        "Network and Cloud Engineer",
+        "Engineering Manager"
+      ],
+      "pathway": [
+        "Step 1: Close highest-priority skill gaps via targeted courses",
+        "Step 2: Take a stretch assignment applying the new skills",
+        "Step 3: Seek mentorship from a senior in the target role",
+        "the candidate can progress within 12 months"
+      ],
+      "actions": [
+        {
+          "skill": "Leadership",
+          "action": "Targeted learning to raise Leadership proficiency",
+          "resource_type": "course",
+          "duration": "4-8 weeks"
+        },
+        {
+          "skill": "People Management",
+          "action": "Targeted learning to raise People Management proficiency",
+          "resource_type": "course",
+          "duration": "4-8 weeks"
+        },
+        {
+          "skill": "Systems Analysis",
+          "action": "Targeted learning to raise Systems Analysis proficiency",
+          "resource_type": "course",
+          "duration": "4-8 weeks"
+        },
+        {
+          "skill": "Stakeholder Management",
+          "action": "Targeted learning to raise Stakeholder Management proficiency",
+          "resource_type": "course",
+          "duration": "4-8 weeks"
+        },
+        {
+          "skill": "Project Management",
+          "action": "Targeted learning to raise Project Management proficiency",
+          "resource_type": "course",
+          "duration": "4-8 weeks"
+        }
+      ],
+      "horizon_months": 12,
+      "confidence": 0.78
+    },
+    "retention_insight": {
+      "risk_level": "high",
+      "risk_score": 0.55,
+      "signals": [
+        "5 high-priority skill gaps may reduce role satisfaction.",
+        "Highly experienced with many lateral matches → external-mobility flight risk."
+      ],
+      "mobility_suggestions": [
+        "Software Developer",
+        "Network and Cloud Engineer"
+      ],
+      "recommended_actions": [
+        "Discuss a personalized development plan in the next 1:1.",
+        "Offer an internal gig or stretch assignment aligned to strengths."
+      ],
+      "confidence": 0.7,
+      "fairness_note": "Decision-support only; not used for termination or any action based on protected attributes."
+    }
+  },
+  "confidence": 0.74,
+  "limitations": [
+    "Outputs are decision-support; final people decisions remain human-led.",
+    "Skill mapping uses an O*NET subset in sample mode; production uses the full taxonomy.",
+    "Resume parsed with heuristic fallback (model unavailable)."
+  ],
+  "agent_collaboration": {
+    "agents_invoked": [
+      "PlannerAgent",
+      "ResumeAnalyzerAgent",
+      "EvaluatorAgent",
+      "SkillGapAgent",
+      "JobMatcherAgent",
+      "CareerAdvisorAgent",
+      "RetentionAgent",
+      "RiskSafetyAgent",
+      "ReporterAgent"
+    ],
+    "feedback_loops": 1,
+    "retries": 2,
+    "fallback_used": true,
+    "approvals": 1,
+    "unsupported_claims_removed": 0
+  },
+  "tokens_used": 848,
+  "tokens_saved": 0
+}

@@ -1,0 +1,398 @@
+
+===== PAGE 1 =====
+Agentathon MVP BRD | Generated from Agentathon kick off meeting transcript 
+Business Requirements Document 
+Agentathon MVP — Workforce Intelligence, Skill Gap and Agentification Platform 
+ 
+Field Details 
+Source meeting Agentathon kick off 
+Meeting date/time 20 May 2026, 5:00 PM–5:30 PM 
+Meeting organizer Elroy Chan 
+Transcript status Meeting was transcribed 
+Primary document purpose Convert meeting discussion into a BRD-ready requirements baseline for the Agentathon MVP 
+Related materials referenced Draft Agentathon deck and follow-up email shared by Elroy Chan 
+ 
+1. Document Purpose 
+This Business Requirements Document captures the business need, scope, candidate solution capabilities, 
+assumptions, open questions, and next-step actions discussed in the Agentathon kick off meeting. The 
+objective is to convert the discussion into a structured requirements baseline that can be used by the team to 
+build, refine, and validate the Agentathon MVP. 
+The meeting discussion focused on an agent-enabled workflow that can analyze an employee’s role, actual 
+work activity, skill profile, task profile, agent coverage, workforce planning implications, learning needs, 
+candidate matching, job description generation, and downstream talent actions. 
+2. Background and Context 
+A draft Agentathon deck had already been prepared as an initial “starter for 10,” with the team asked to iterate 
+and consider what else needed to be answered. The draft material included sections such as “What are we 
+solving?”, “Why are we solving?”, “Does the Problem redefine based of this?”, “Architecture of potential 
+solution,” and “Appendix,” indicating that the project already had an initial problem framing and solution 
+architecture concept. 
+During the meeting, Elroy Chan walked through a target user experience in which an agent first understands a 
+user’s skill set, compares a formal job description against actual work performed, checks available agents on a 
+“shelf,” identifies how much of the role is agentified, and then extends this logic into workforce planning, skill 
+gap analysis, learning pathways, candidate matching, job description generation, and recruitment support. 
+3. Business Problem Statement 
+3.1 Core Problem 
+Organizations lack a structured, automated way to compare what employees are formally expected to do 
+against what they actually do, identify the skills required, determine which tasks can be supported or 
+automated by available agents, and translate those insights into workforce planning, learning, hiring, and 
+mobility decisions. 
+
+===== PAGE 2 =====
+Agentathon MVP BRD | Generated from Agentathon kick off meeting transcript 
+3.2 Evidence from Discussion 
+ The formal job description may not match the actual work being performed; the discussion used an 
+example where actual tasks could be materially different from the job description. 
+ The intended workflow should combine formal role expectations with observed work activity to create a 
+more realistic view of responsibilities and skills. 
+ Work requests may come from multiple operational channels including email, Teams or Slack, Jira, 
+ServiceNow, Monday.com, Confluence, and SharePoint depending on department and role. 
+4. Business Objectives 
+ID Business Objective 
+BO-01 Create an automated way to identify an employee’s actual role, responsibilities, tasks, and skills by combining 
+formal job descriptions with real work activity. 
+BO-02 Determine what proportion of a person’s work can currently be supported by available agents. 
+BO-03 Identify tasks not currently supported by available agents. 
+BO-04 Extend individual analysis across employees to understand enterprise-level agentification. 
+BO-05 Support strategic workforce planning by identifying future skill requirements based on growth areas. 
+BO-06 Identify internal candidates who closely match future workforce needs but require training. 
+BO-07 Generate job descriptions for backfilling existing roles and advertising for new growth roles. 
+BO-08 Support candidate screening, job matching, skill gap analysis, career pathways, and retention skill intelligence. 
+BO-09 Provide a human-in-the-loop validation experience to reduce hallucination risk. 
+ 
+5. Proposed Solution Overview 
+The proposed solution is an agentic workforce intelligence platform that ingests role, task, skill, and work 
+activity data; compares actual work against formal job descriptions; maps tasks to available AI agents; 
+identifies agentification coverage; and provides outputs for workforce planning, learning and development, 
+talent acquisition, performance-management-adjacent planning, and internal mobility. 
+The solution concept includes a high-level orchestration agent, potentially supported by sub-agents or 
+functions for skills, headcount, workforce planning, candidate screening, skill gap analysis, and job description 
+generation. 
+6. Scope 
+6.1 In Scope for MVP 
+Scope Area Description 
+Workforce planning Analyze future workforce needs based on strategic growth inputs. 
+Talent acquisition Generate candidate profiles, job descriptions, and support candidate screening. 
+Performance-management-adjacent 
+insight Use role/task/skill data to understand work, skills, gaps, and development paths. 
+Learning and development Identify learning paths and training needs for internal candidates. 
+Role and task analysis Compare formal job descriptions against actual work activity. 
+Agentification assessment Identify which tasks can be supported by agents and which remain unsupported. 
+Human validation workflow Require users to validate task lists, agent matches, and proposed plans. 
+ 
+6.2 Potentially Out of Scope for MVP 
+Area Reason for Exclusion / Deferral 
+
+===== PAGE 3 =====
+Agentathon MVP BRD | Generated from Agentathon kick off meeting transcript 
+Total rewards Mentioned as an HR function, but not positioned as part of the current solution. 
+Employee engagement Mentioned as an HR function, but not positioned as part of the current solution. 
+Offboarding and retirement Mentioned as an HR function, but not positioned as relevant to the MVP. 
+Onboarding Mentioned as an HR function, but not positioned as relevant to the MVP. 
+General employee self-service for all 
+roles A broader employee-facing version may be considered for Version 2. 
+ 
+7. Target Users and Stakeholders 
+Stakeholder / User Type Expected Role in Solution 
+HR / workforce planning users Assess current and future skills, workforce needs, internal candidates, and headcount 
+implications. 
+Talent acquisition users Use generated job descriptions, structured candidate profiles, and candidate 
+matching outputs. 
+Learning and development users Use skill gap outputs to assign or recommend learning paths. 
+Managers / business leaders Use workforce insights to understand future skill needs, role coverage, agentification, 
+and candidate readiness. 
+Employees / internal candidates Potential future users for career pathway recommendations and agent support 
+discovery. 
+Development team Build repository, manage keys, and develop MVP components. 
+ 
+8. Business Process Flow 
+8.1 Current / Implied Manual Process 
+1. A user’s formal role is understood through a job description. 
+2. Actual work is inferred from work activity, especially emails, and potentially Teams or Slack, Jira, 
+ServiceNow, Monday.com, and other department-specific systems. 
+3. The formal job description and actual work activity may not match, requiring reconciliation. 
+4. Skills, gaps, and workforce implications are interpreted manually. 
+5. Hiring, learning, and career decisions are developed from that interpretation. 
+8.2 Proposed Future-State Process 
+6. The system retrieves or ingests the user’s job description. 
+7. The system scans approved work activity sources to identify actual recurring tasks and responsibilities. 
+8. The system compares job description responsibilities against actual tasks. 
+9. The system generates a consolidated role and responsibility profile. 
+10. The system extracts explicit and implicit skills associated with the person’s work. 
+11. The system checks the available agent shelf to identify which tasks or skills can be supported by existing 
+agents. 
+12. The system calculates an agentification score or coverage view for the role. 
+13. The system identifies unsupported tasks and potential automation opportunities. 
+14. A human user validates task lists, agent matches, and proposed plans before assignment or execution. 
+15. The system can extend analysis to workforce planning, learning pathways, candidate matching, job 
+description generation, and recruitment support. 
+9. Functional Requirements 
+ID Requirement Priority 
+
+===== PAGE 4 =====
+Agentathon MVP BRD | Generated from Agentathon kick off meeting transcript 
+FR-01 The solution shall ingest or retrieve an employee’s job description. Must Have 
+FR-02 The solution shall identify actual tasks performed by the employee from work activity data. Must Have 
+FR-03 The solution shall compare formal job description responsibilities with actual tasks performed. Must Have 
+FR-04 The solution shall combine the job description and observed task list into a consolidated role and 
+responsibility profile. Must Have 
+FR-05 The solution shall extract skills required to perform the consolidated role and responsibilities. Must Have 
+FR-06 The solution shall support email as a primary source for identifying work requests and tasks. Must Have 
+FR-07 The solution should consider Teams or Slack as sources for requests or work activity where 
+applicable. Should Have 
+FR-08 The solution should consider Jira as a workflow source for departments or roles where Jira is 
+used. Should Have 
+FR-09 The solution should consider ServiceNow as a work source for IT, network, or service desk-style 
+teams. Should Have 
+FR-10 The solution should consider Monday.com as an additional workflow source if used by relevant 
+teams. Could Have 
+FR-11 The solution may use Confluence or SharePoint as repositories for task details or supporting 
+context. Should Have 
+FR-12 The solution shall check an available “agent shelf” to identify agents that can support tasks, 
+skills, or responsibilities. Must Have 
+FR-13 The solution shall identify tasks currently supported by available agents. Must Have 
+FR-14 The solution shall identify tasks not currently supported by available agents. Must Have 
+FR-15 The solution shall calculate or present an agentification score or coverage measure for an 
+individual role. Must Have 
+FR-16 The solution should aggregate individual agentification results across employees to produce an 
+enterprise-level view. Should Have 
+FR-17 The solution should identify how much of a role is composed of automatable, agent-supported, or 
+manual tasks. Should Have 
+FR-18 The solution shall allow a human user to validate whether generated task lists are correct. Must Have 
+FR-19 The solution shall allow a human user to validate whether proposed agent matches are suitable. Must Have 
+FR-20 The solution should present a proposed plan and allow users to request changes before 
+execution. Should Have 
+FR-21 The solution should support selected assignment of tasks to agents after validation. Should Have 
+FR-22 The solution shall accept strategic growth inputs and derive future skill needs. Must Have 
+FR-23 The solution should support analysis of what the headcount profile should look like in two years. Should Have 
+FR-24 The solution shall identify internal candidates who match future skill requirements. Must Have 
+FR-25 The solution shall identify internal candidates who are close matches but require training. Must Have 
+FR-26 The solution shall identify skill gaps between current employees and target future roles or 
+business needs. Must Have 
+FR-27 The solution should generate learning path recommendations based on identified skill gaps and 
+future skill needs. Should Have 
+FR-28 The solution may support assigning learning items to employees through a learning platform, 
+subject to validation. Could Have 
+FR-29 The solution shall generate structured candidate profiles. Must Have 
+FR-30 The solution shall generate job descriptions for backfilling current roles and recruiting for new 
+roles. Must Have 
+FR-31 The solution may support publishing job descriptions to LinkedIn or similar external platforms. Could Have 
+FR-32 The solution shall support CV or resume screening. Should Have 
+FR-33 The solution shall extract explicit skills from resumes or profiles. Should Have 
+FR-34 The solution shall infer implicit skills from resume or work activity evidence. Should Have 
+FR-35 The solution shall perform weighted skill gap analysis. Should Have 
+FR-36 The solution shall perform job matching to assess suitability of a candidate for a profile. Should Have 
+FR-37 The solution should support career pathway recommendations for existing employees. Should Have 
+FR-38 The solution should support retention skill intelligence. Could Have 
+ 
+10. Non-Functional Requirements 
+ID Requirement Priority 
+NFR-01 The solution shall include controls to reduce hallucination risk. Must Have 
+
+===== PAGE 5 =====
+Agentathon MVP BRD | Generated from Agentathon kick off meeting transcript 
+NFR-02 The solution shall provide explainable task-to-agent matching outputs so users can validate the 
+mapping. Must Have 
+NFR-03 The solution should support modular architecture using an orchestration agent and sub-agents 
+or functions. Should Have 
+NFR-04 The solution should be extensible beyond the initial HR use case in a future version. Should Have 
+NFR-05 The solution shall respect access, privacy, and data governance requirements for employee 
+data and communications. Must Have 
+NFR-06 The solution should support integration with multiple systems depending on department 
+workflows. Should Have 
+NFR-07 The solution should support a repository and API key setup for development. Should Have 
+ 
+11. Data Requirements 
+Data Category Required / Potential Sources Purpose 
+Job descriptions Job description repository or linked 
+source Establish formal role and responsibility baseline. 
+Emails Employee mailbox, subject to approved 
+access model Identify actual tasks and work requests. 
+Teams / Slack messages Collaboration platforms, if applicable Capture work requests that do not come through 
+email. 
+Jira tickets Jira Capture project or workflow tasks. 
+ServiceNow tickets ServiceNow Capture service desk, IT, or network work. 
+Monday.com items Monday.com Capture work tasks if used by relevant teams. 
+Confluence / SharePoint Knowledge repositories Store task details or contextual documentation. 
+Agent shelf Internal catalogue of available agents Identify which agents can support which tasks or 
+skills. 
+Resumes / CVs Uploaded resumes or candidate profiles Extract explicit and implicit skills and perform 
+matching. 
+Strategic growth inputs Business strategy or planning inputs Determine future skill and headcount requirements. 
+Learning platform data Learning platform, if integrated Assign or recommend learning paths. 
+ 
+12. MVP Architecture Concept 
+The MVP should be structured around an orchestration layer that coordinates multiple analysis functions or 
+sub-agents. The transcript indicates an orchestration agent over the top, a possible logic engine, and potential 
+sub-agents or functions for skills, headcount, workforce planning, candidate screening, skill gap analysis, and 
+job description generation. 
+Component Description 
+Orchestration Agent Coordinates user flow, invokes sub-agents/functions, manages sequence and validation 
+checkpoints. 
+Role Profiler Retrieves job descriptions and creates formal role baseline. 
+Work Activity Analyzer Scans approved data sources to identify actual recurring tasks. 
+Role Reality Comparator Compares formal role description against actual work. 
+Skill Extractor Extracts explicit and implicit skills from job descriptions, work activity, resumes, or profiles. 
+Agent Shelf Matcher Maps tasks and skills to available agents. 
+Agentification Scorer Calculates individual and potentially enterprise-level agentification coverage. 
+Workforce Planner Uses strategic growth inputs to identify future skills and headcount needs. 
+Learning Path Recommender Identifies skill gaps and proposes learning paths. 
+Candidate Matcher Screens resumes, identifies skill gaps, and matches candidates to roles. 
+Career Pathway Advisor Suggests future career pathways for current employees. 
+Human Validation Interface Enables users to review, approve, reject, or modify recommendations. 
+ 
+
+===== PAGE 6 =====
+Agentathon MVP BRD | Generated from Agentathon kick off meeting transcript 
+13. Key User Journeys 
+Journey 1 — Individual Agentification Assessment 
+16. User initiates role analysis. 
+17. System retrieves the job description. 
+18. System checks emails and other approved work sources for actual tasks. 
+19. System generates a consolidated task and responsibility list. 
+20. System checks the agent shelf. 
+21. System identifies agent-supported and unsupported tasks. 
+22. System presents an agentification score and asks the user to validate the result. 
+Journey 2 — HR Workforce Planning 
+23. User provides strategic growth inputs. 
+24. System identifies future skill sets required. 
+25. System looks internally for people who match or partially match the required skill sets. 
+26. System identifies close-match candidates requiring training. 
+27. System proposes learning paths or asks whether to assign training through a learning platform. 
+Journey 3 — Talent Acquisition and Backfill 
+28. System identifies internal people suitable for growth opportunities. 
+29. System generates job descriptions for roles that need to be backfilled. 
+30. System generates job descriptions for new strategic growth roles. 
+31. System may support advertising the role externally. 
+32. System screens CVs or resumes and identifies candidate matches. 
+33. System can suggest tightening the job description if too many candidates match. 
+Journey 4 — Resume and Skill Intelligence 
+34. User uploads a resume or profile. 
+35. System identifies explicit skills, implicit skills, and mapped skills. 
+36. System performs weighted skill gap analysis. 
+37. System assesses job matching and role suitability. 
+38. System proposes career pathways or retention skill intelligence outputs where relevant. 
+14. Assumptions 
+ID Assumption Treatment 
+A-01 Email is a major source of work requests for many head office roles. Validate by role type. 
+A-02 Different departments will have different work intake systems. Source mapping required by 
+department. 
+A-03 Confluence and SharePoint are more likely repositories than request-
+intake systems. Working assumption from discussion. 
+A-04 HR may have access to relevant employee work data. Must be formally validated with Legal, 
+HR, IT, Security, and Data Privacy. 
+A-05 The first MVP may focus on selected HR functions rather than all HR 
+functions. Recommended scope direction. 
+A-06 A broader employee-facing version may be deferred to Version 2. Future-state assumption. 
+ 
+
+===== PAGE 7 =====
+Agentathon MVP BRD | Generated from Agentathon kick off meeting transcript 
+15. Risks, Issues and Controls 
+ID Risk / Issue Proposed Control 
+R-01 AI hallucination in generated task lists, role profiles, or 
+agent matches. 
+Require human-in-the-loop validation before 
+decisions or task assignment. 
+R-02 Unvalidated access to employee emails or work activity 
+data. 
+Validate privacy, compliance, legal, IT, and HR 
+governance before implementation. 
+R-03 Work source fragmentation across multiple platforms. Define source hierarchy and department-specific 
+connectors. 
+R-04 MVP scope creep across all HR functions. Limit MVP scope and defer unrelated HR areas. 
+R-05 Candidate or employee scoring could be sensitive if used 
+for performance conclusions. 
+Position outputs as decision support, not final 
+employee evaluation; require human review and 
+governance. 
+R-06 Repository, API keys, and system access may not be ready. Assign setup ownership and validate access early. 
+ 
+16. Open Questions 
+ID Open Question Why It Matters 
+OQ-01 What exact data sources are approved for MVP ingestion? Determines integration scope and 
+privacy model. 
+OQ-02 What is the approved access model for employee communications and 
+work activity data? 
+Critical for privacy, compliance, and 
+feasibility. 
+OQ-03 Should the agent act autonomously, semi-autonomously, or only after 
+human approval? 
+Determines workflow design and risk 
+controls. 
+OQ-04 What is the exact MVP user group: HR team only, selected HR functions, 
+or broader workforce users? Determines scope and user stories. 
+OQ-05 How should the two-year headcount profile be calculated? Explicitly identified as not yet answered. 
+OQ-06 How should learning paths be generated and assigned? Explicitly identified as not yet answered. 
+OQ-07 How should agentification scoring be defined? Required for credible measurement. 
+OQ-08 Which existing POC components can be reused? Could accelerate MVP development. 
+ 
+17. Acceptance Criteria 
+ID Acceptance Criteria 
+AC-01 Given a job description and approved work activity data, the system can generate a consolidated list of actual 
+responsibilities and tasks. 
+AC-02 Given a consolidated task list, the system can identify which tasks map to available agents and which do not. 
+AC-03 Given task-to-agent mapping outputs, the user can validate or adjust the proposed mapping before any 
+assignment. 
+AC-04 Given strategic growth inputs, the system can identify future skill requirements. 
+AC-05 Given future skill requirements and internal profiles, the system can identify internal candidates who match or 
+partially match required skills. 
+AC-06 Given identified skill gaps, the system can propose learning path needs or training recommendations. 
+AC-07 Given a role requirement, the system can generate a structured candidate profile and job description. 
+AC-08 Given a resume or candidate profile, the system can identify explicit skills, implicit skills, skill gaps, and job 
+suitability. 
+AC-09 The system includes a documented privacy and access control approach before processing employee 
+communications or work activity data. 
+ 
+18. Immediate Actions Captured from the Meeting 
+Owner Action 
+Elroy Chan Create the BRD for the next day. 
+Hitesh Shyamsunder Taneja Create the repository and keys, and check access. 
+
+===== PAGE 8 =====
+Agentathon MVP BRD | Generated from Agentathon kick off meeting transcript 
+Hitesh Shyamsunder Taneja 
+Share or continue developing the existing POC for resume parsing, skill extraction, 
+weighted skill gap analysis, job matching, career pathways, retention skill intelligence, and 
+agentification scoring. 
+Elroy Chan Schedule another touchpoint around 4 o’clock the following day. 
+Manali Malkani Review the PRD/BRD once shared and provide feedback or edits. 
+ 
+19. Recommended MVP Definition 
+A human-validated workforce intelligence and agentification platform that analyzes formal job descriptions and 
+actual work activity, extracts responsibilities and skills, maps tasks to available agents, identifies skill gaps and 
+agentification opportunities, and supports HR workforce planning, talent acquisition, learning and 
+development, and internal mobility decisions. 
+20. Suggested MVP Release Boundary 
+20.1 MVP Release 1 — Recommended Focus 
+ Job description ingestion. 
+ Email/work activity task extraction from approved sources. 
+ Consolidated role and responsibility profile. 
+ Skill extraction. 
+ Agent shelf matching. 
+ Agentification score and unsupported task list. 
+ Human validation screen or workflow. 
+ Resume parsing and skill gap POC integration. 
+ BRD/PRD and repository setup. 
+20.2 MVP Release 2 — Recommended Deferred Capabilities 
+ Company-wide agentification analytics. 
+ Two-year headcount profile modelling. 
+ Learning platform assignment integration. 
+ External job posting integration. 
+ Broader employee self-service agent discovery. 
+ Fully autonomous task-to-agent assignment, if approved. 
+21. Executive Summary Version 
+The Agentathon MVP is intended to help HR and workforce planning teams understand the gap between formal 
+job descriptions and actual work performed, identify the skills required for current and future roles, determine 
+which tasks can be supported by available AI agents, and support workforce planning, talent acquisition, 
+learning pathways, internal mobility, and candidate matching. 
+The strongest near-term MVP appears to be a human-validated platform that analyzes job descriptions and 
+work activity, identifies actual tasks and skills, maps them to available agents, and presents users with a 
+validated agentification and skill-gap view. This should be supported by the existing proof of concept for resume 
+parsing, explicit and implicit skill extraction, weighted skill gap analysis, job matching, career pathways, 
+retention skill intelligence, and agentification scoring. 
+
+===== PAGE 9 =====
+Agentathon MVP BRD | Generated from Agentathon kick off meeting transcript 
+The highest-priority unresolved items are the data access model, approved source systems, privacy and 
+governance boundaries, definition of agentification scoring, treatment of autonomous versus human-approved 
+workflows, two-year headcount modelling, and learning path generation. 

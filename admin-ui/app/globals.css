@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+
+body {
+  background:
+    radial-gradient(1200px 600px at 80% -10%, rgba(99, 102, 241, 0.18), transparent),
+    radial-gradient(900px 500px at -10% 10%, rgba(34, 211, 238, 0.12), transparent),
+    #0b1020;
+  color: #e5e9f5;
+}
+
+.card {
+  @apply rounded-xl border border-edge bg-panel/70 backdrop-blur p-5 shadow-lg;
+}
+.btn {
+  @apply rounded-lg px-3 py-2 text-sm font-medium transition border border-edge hover:border-accent;
+}
+.btn-primary {
+  @apply rounded-lg px-3 py-2 text-sm font-semibold bg-accent text-white hover:opacity-90 transition;
+}
+.badge {
+  @apply inline-flex items-center rounded-full px-2 py-0.5 text-xs font-medium;
+}
+.trace-line { @apply font-mono text-xs leading-relaxed; }

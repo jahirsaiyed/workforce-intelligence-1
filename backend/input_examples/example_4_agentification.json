@@ -1,0 +1,6 @@
+{
+  "workstream": "agentification",
+  "target_role": "Senior Operations Analyst",
+  "job_description": "Senior Operations Analyst\nPrepare weekly operations reports and dashboards\nValidate supplier invoices and reconcile discrepancies\nCoordinate cross-team meetings and follow up on action items\nAnalyze process bottlenecks and recommend improvements\nMaintain compliance documentation and certifications",
+  "work_activity": "email: send the weekly operations dashboard by Friday\njira: reconcile March supplier invoices and discrepancies\nemail: schedule the cross-team sync and send reminders\nservicenow: update compliance certificate records\nemail: pull the attrition numbers and generate the QBR report\nslack: follow up on action items from Monday meeting"
+}

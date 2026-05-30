@@ -1,0 +1,321 @@
+{
+  "trace_id": "run_52154ed5ccb3",
+  "run_id": "run_068c017e0508",
+  "status": "completed",
+  "workstream": "agentification",
+  "result": {
+    "job_description_profile": {
+      "role_title": "Senior Operations Analyst",
+      "responsibilities": [
+        "Senior Operations Analyst",
+        "Prepare weekly operations reports and dashboards",
+        "Validate supplier invoices and reconcile discrepancies",
+        "Coordinate cross-team meetings and follow up on action items",
+        "Analyze process bottlenecks and recommend improvements",
+        "Maintain compliance documentation and certifications"
+      ],
+      "required_skills": [],
+      "source": "api",
+      "confidence": 0.6
+    },
+    "consolidated_role": {
+      "role_title": "Senior Operations Analyst",
+      "matched": [
+        "Prepare weekly operations reports and dashboards",
+        "Validate supplier invoices and reconcile discrepancies",
+        "Coordinate cross-team meetings and follow up on action items"
+      ],
+      "jd_only": [
+        "Senior Operations Analyst",
+        "Analyze process bottlenecks and recommend improvements",
+        "Maintain compliance documentation and certifications"
+      ],
+      "emergent": [
+        "schedule the cross-team sync and send reminders",
+        "update compliance certificate records",
+        "pull the attrition numbers and generate the QBR report"
+      ],
+      "tasks": [
+        {
+          "description": "send the weekly operations dashboard by Friday",
+          "source": "email",
+          "frequency": "recurring",
+          "automation_class": "automatable",
+          "matched_agent": "SchedulingAgent",
+          "match_score": 0.375,
+          "rationale": "Matches SchedulingAgent shelf capabilities (blended score 0.38 ≥ 0.3)."
+        },
+        {
+          "description": "reconcile March supplier invoices and discrepancies",
+          "source": "jira",
+          "frequency": "recurring",
+          "automation_class": "manual",
+          "matched_agent": null,
+          "match_score": 0.146,
+          "rationale": "No shelf agent above threshold (best ApprovalRoutingAgent at 0.15); remains manual."
+        },
+        {
+          "description": "schedule the cross-team sync and send reminders",
+          "source": "email",
+          "frequency": "recurring",
+          "automation_class": "automatable",
+          "matched_agent": "SchedulingAgent",
+          "match_score": 0.718,
+          "rationale": "Matches SchedulingAgent shelf capabilities (blended score 0.72 ≥ 0.3)."
+        },
+        {
+          "description": "update compliance certificate records",
+          "source": "servicenow",
+          "frequency": "recurring",
+          "automation_class": "automatable",
+          "matched_agent": "DataEntryAgent",
+          "match_score": 0.695,
+          "rationale": "Matches DataEntryAgent shelf capabilities (blended score 0.69 ≥ 0.3)."
+        },
+        {
+          "description": "pull the attrition numbers and generate the QBR report",
+          "source": "email",
+          "frequency": "recurring",
+          "automation_class": "automatable",
+          "matched_agent": "AnalyticsAgent",
+          "match_score": 0.367,
+          "rationale": "Matches AnalyticsAgent shelf capabilities (blended score 0.37 ≥ 0.3)."
+        },
+        {
+          "description": "follow up on action items from Monday meeting",
+          "source": "slack",
+          "frequency": "recurring",
+          "automation_class": "automatable",
+          "matched_agent": "StatusUpdateAgent",
+          "match_score": 0.406,
+          "rationale": "Matches StatusUpdateAgent shelf capabilities (blended score 0.41 ≥ 0.3)."
+        },
+        {
+          "description": "Senior Operations Analyst",
+          "source": "jd",
+          "frequency": "recurring",
+          "automation_class": "manual",
+          "matched_agent": null,
+          "match_score": 0.163,
+          "rationale": "No shelf agent above threshold (best DocumentDraftingAgent at 0.16); remains manual."
+        },
+        {
+          "description": "Analyze process bottlenecks and recommend improvements",
+          "source": "jd",
+          "frequency": "recurring",
+          "automation_class": "agent_supported",
+          "matched_agent": "LearningAgent",
+          "match_score": 0.362,
+          "rationale": "Matches LearningAgent shelf capabilities (blended score 0.36 ≥ 0.3)."
+        },
+        {
+          "description": "Maintain compliance documentation and certifications",
+          "source": "jd",
+          "frequency": "recurring",
+          "automation_class": "agent_supported",
+          "matched_agent": "ComplianceAgent",
+          "match_score": 0.426,
+          "rationale": "Matches ComplianceAgent shelf capabilities (blended score 0.43 ≥ 0.3)."
+        }
+      ],
+      "skills": [],
+      "confidence": 0.7
+    },
+    "task_agent_matches": {
+      "matches": [
+        {
+          "task": "send the weekly operations dashboard by Friday",
+          "agent_id": null,
+          "agent_name": "SchedulingAgent",
+          "supported": true,
+          "score": 0.375,
+          "rationale": "Matches SchedulingAgent shelf capabilities (blended score 0.38 ≥ 0.3)."
+        },
+        {
+          "task": "reconcile March supplier invoices and discrepancies",
+          "agent_id": null,
+          "agent_name": null,
+          "supported": false,
+          "score": 0.146,
+          "rationale": "No shelf agent above threshold (best ApprovalRoutingAgent at 0.15); remains manual."
+        },
+        {
+          "task": "schedule the cross-team sync and send reminders",
+          "agent_id": null,
+          "agent_name": "SchedulingAgent",
+          "supported": true,
+          "score": 0.718,
+          "rationale": "Matches SchedulingAgent shelf capabilities (blended score 0.72 ≥ 0.3)."
+        },
+        {
+          "task": "update compliance certificate records",
+          "agent_id": null,
+          "agent_name": "DataEntryAgent",
+          "supported": true,
+          "score": 0.695,
+          "rationale": "Matches DataEntryAgent shelf capabilities (blended score 0.69 ≥ 0.3)."
+        },
+        {
+          "task": "pull the attrition numbers and generate the QBR report",
+          "agent_id": null,
+          "agent_name": "AnalyticsAgent",
+          "supported": true,
+          "score": 0.367,
+          "rationale": "Matches AnalyticsAgent shelf capabilities (blended score 0.37 ≥ 0.3)."
+        },
+        {
+          "task": "follow up on action items from Monday meeting",
+          "agent_id": null,
+          "agent_name": "StatusUpdateAgent",
+          "supported": true,
+          "score": 0.406,
+          "rationale": "Matches StatusUpdateAgent shelf capabilities (blended score 0.41 ≥ 0.3)."
+        },
+        {
+          "task": "Senior Operations Analyst",
+          "agent_id": null,
+          "agent_name": null,
+          "supported": false,
+          "score": 0.163,
+          "rationale": "No shelf agent above threshold (best DocumentDraftingAgent at 0.16); remains manual."
+        },
+        {
+          "task": "Analyze process bottlenecks and recommend improvements",
+          "agent_id": null,
+          "agent_name": "LearningAgent",
+          "supported": true,
+          "score": 0.362,
+          "rationale": "Matches LearningAgent shelf capabilities (blended score 0.36 ≥ 0.3)."
+        },
+        {
+          "task": "Maintain compliance documentation and certifications",
+          "agent_id": null,
+          "agent_name": "ComplianceAgent",
+          "supported": true,
+          "score": 0.426,
+          "rationale": "Matches ComplianceAgent shelf capabilities (blended score 0.43 ≥ 0.3)."
+        }
+      ]
+    },
+    "agentification_score": {
+      "role_title": "Senior Operations Analyst",
+      "total_tasks": 9,
+      "automatable_pct": 55.6,
+      "agent_supported_pct": 22.2,
+      "manual_pct": 22.2,
+      "coverage_pct": 77.8,
+      "supported_tasks": [
+        "send the weekly operations dashboard by Friday",
+        "schedule the cross-team sync and send reminders",
+        "update compliance certificate records",
+        "pull the attrition numbers and generate the QBR report",
+        "follow up on action items from Monday meeting",
+        "Analyze process bottlenecks and recommend improvements",
+        "Maintain compliance documentation and certifications"
+      ],
+      "unsupported_tasks": [
+        "reconcile March supplier invoices and discrepancies",
+        "Senior Operations Analyst"
+      ],
+      "matches": [
+        {
+          "task": "send the weekly operations dashboard by Friday",
+          "agent_id": null,
+          "agent_name": "SchedulingAgent",
+          "supported": true,
+          "score": 0.375,
+          "rationale": "Matches SchedulingAgent shelf capabilities (blended score 0.38 ≥ 0.3)."
+        },
+        {
+          "task": "reconcile March supplier invoices and discrepancies",
+          "agent_id": null,
+          "agent_name": null,
+          "supported": false,
+          "score": 0.146,
+          "rationale": "No shelf agent above threshold (best ApprovalRoutingAgent at 0.15); remains manual."
+        },
+        {
+          "task": "schedule the cross-team sync and send reminders",
+          "agent_id": null,
+          "agent_name": "SchedulingAgent",
+          "supported": true,
+          "score": 0.718,
+          "rationale": "Matches SchedulingAgent shelf capabilities (blended score 0.72 ≥ 0.3)."
+        },
+        {
+          "task": "update compliance certificate records",
+          "agent_id": null,
+          "agent_name": "DataEntryAgent",
+          "supported": true,
+          "score": 0.695,
+          "rationale": "Matches DataEntryAgent shelf capabilities (blended score 0.69 ≥ 0.3)."
+        },
+        {
+          "task": "pull the attrition numbers and generate the QBR report",
+          "agent_id": null,
+          "agent_name": "AnalyticsAgent",
+          "supported": true,
+          "score": 0.367,
+          "rationale": "Matches AnalyticsAgent shelf capabilities (blended score 0.37 ≥ 0.3)."
+        },
+        {
+          "task": "follow up on action items from Monday meeting",
+          "agent_id": null,
+          "agent_name": "StatusUpdateAgent",
+          "supported": true,
+          "score": 0.406,
+          "rationale": "Matches StatusUpdateAgent shelf capabilities (blended score 0.41 ≥ 0.3)."
+        },
+        {
+          "task": "Senior Operations Analyst",
+          "agent_id": null,
+          "agent_name": null,
+          "supported": false,
+          "score": 0.163,
+          "rationale": "No shelf agent above threshold (best DocumentDraftingAgent at 0.16); remains manual."
+        },
+        {
+          "task": "Analyze process bottlenecks and recommend improvements",
+          "agent_id": null,
+          "agent_name": "LearningAgent",
+          "supported": true,
+          "score": 0.362,
+          "rationale": "Matches LearningAgent shelf capabilities (blended score 0.36 ≥ 0.3)."
+        },
+        {
+          "task": "Maintain compliance documentation and certifications",
+          "agent_id": null,
+          "agent_name": "ComplianceAgent",
+          "supported": true,
+          "score": 0.426,
+          "rationale": "Matches ComplianceAgent shelf capabilities (blended score 0.43 ≥ 0.3)."
+        }
+      ],
+      "confidence": 0.8
+    }
+  },
+  "confidence": 0.7,
+  "limitations": [
+    "Outputs are decision-support; final people decisions remain human-led.",
+    "Skill mapping uses an O*NET subset in sample mode; production uses the full taxonomy."
+  ],
+  "agent_collaboration": {
+    "agents_invoked": [
+      "PlannerAgent",
+      "RoleProfilerAgent",
+      "WorkActivityAnalyzerAgent",
+      "RoleRealityComparatorAgent",
+      "AgentShelfMatcherAgent",
+      "AgentificationScorerAgent",
+      "RiskSafetyAgent",
+      "ReporterAgent"
+    ],
+    "feedback_loops": 0,
+    "retries": 0,
+    "fallback_used": false,
+    "approvals": 1,
+    "unsupported_claims_removed": 0
+  },
+  "tokens_used": 506,
+  "tokens_saved": 0
+}

@@ -1,0 +1,128 @@
+{
+  "trace_id": "run_e9d92eb3a657",
+  "run_id": "run_eda28d3dde45",
+  "status": "completed",
+  "workstream": "workforce_planning",
+  "result": {
+    "workforce_plan": {
+      "growth_summary": "We are expanding our data science and machine learning capabilities by 50% over the next two years to support new analytics products and an AI platform initiative.",
+      "future_roles": [
+        "Data Scientist",
+        "Network and Cloud Engineer",
+        "Software Developer"
+      ],
+      "future_skills": [
+        {
+          "skill": "Machine Learning",
+          "reason": "required by targeted future roles",
+          "priority": "high"
+        },
+        {
+          "skill": "Statistics",
+          "reason": "required by targeted future roles",
+          "priority": "high"
+        },
+        {
+          "skill": "Programming",
+          "reason": "required by targeted future roles",
+          "priority": "high"
+        },
+        {
+          "skill": "Cloud Computing",
+          "reason": "required by targeted future roles",
+          "priority": "high"
+        },
+        {
+          "skill": "Data Visualization",
+          "reason": "required by targeted future roles",
+          "priority": "high"
+        },
+        {
+          "skill": "SQL",
+          "reason": "required by targeted future roles",
+          "priority": "high"
+        },
+        {
+          "skill": "Critical Thinking",
+          "reason": "required by targeted future roles",
+          "priority": "high"
+        },
+        {
+          "skill": "Networking",
+          "reason": "required by targeted future roles",
+          "priority": "high"
+        },
+        {
+          "skill": "Security",
+          "reason": "required by targeted future roles",
+          "priority": "high"
+        },
+        {
+          "skill": "Linux",
+          "reason": "required by targeted future roles",
+          "priority": "high"
+        }
+      ],
+      "headcount": {
+        "horizon_months": 24,
+        "current_headcount": 8,
+        "projected_headcount": 12,
+        "rationale": "50% growth targeted; projection over 24 months (Release-2 modelling)."
+      },
+      "confidence": 0.72
+    },
+    "internal_candidates": {
+      "target_role": "Data Scientist",
+      "candidates": [
+        {
+          "name": "Lena Park",
+          "current_role": "Data Analyst",
+          "coverage_pct": 62.5,
+          "band": "needs_training",
+          "missing_skills": [
+            "Programming",
+            "Communication",
+            "Cloud Computing"
+          ],
+          "rationale": "5/8 required skills for Data Scientist."
+        },
+        {
+          "name": "Nadia Hassan",
+          "current_role": "Data Analyst",
+          "coverage_pct": 50.0,
+          "band": "needs_training",
+          "missing_skills": [
+            "Machine Learning",
+            "Programming",
+            "Critical Thinking",
+            "Cloud Computing"
+          ],
+          "rationale": "4/8 required skills for Data Scientist."
+        }
+      ],
+      "ready_count": 0,
+      "needs_training_count": 2,
+      "confidence": 0.75
+    }
+  },
+  "confidence": 0.73,
+  "limitations": [
+    "Outputs are decision-support; final people decisions remain human-led.",
+    "Skill mapping uses an O*NET subset in sample mode; production uses the full taxonomy."
+  ],
+  "agent_collaboration": {
+    "agents_invoked": [
+      "WorkforcePlannerAgent",
+      "InternalCandidateMatcherAgent",
+      "RiskSafetyAgent",
+      "ReporterAgent"
+    ],
+    "feedback_loops": 0,
+    "retries": 0,
+    "fallback_used": false,
+    "approvals": 1,
+    "unsupported_claims_removed": 0
+  },
+  "tokens_used": 0,
+  "tokens_saved": 0
+}

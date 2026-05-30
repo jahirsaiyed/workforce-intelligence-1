@@ -1,0 +1,34 @@
+{
+  "trace_id": "run_5bd2bb597cc4",
+  "run_id": "run_ca01041e8ff0",
+  "status": "completed",
+  "workstream": "help_desk",
+  "result": {
+    "candidate_profile": null,
+    "skill_gap_report": null,
+    "job_match_ranking": null,
+    "career_plan": null,
+    "retention_insight": null
+  },
+  "confidence": 0.5,
+  "limitations": [
+    "Outputs are decision-support; final people decisions remain human-led.",
+    "Skill mapping uses an O*NET subset in sample mode; production uses the full taxonomy."
+  ],
+  "agent_collaboration": {
+    "agents_invoked": [
+      "TriageAgent",
+      "RoutingAgent",
+      "ResolutionAgent",
+      "EvaluatorAgent",
+      "ReporterAgent"
+    ],
+    "feedback_loops": 0,
+    "retries": 0,
+    "fallback_used": false,
+    "approvals": 0,
+    "unsupported_claims_removed": 0
+  },
+  "tokens_used": 7582,
+  "tokens_saved": 0
+}

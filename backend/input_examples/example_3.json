@@ -1,0 +1,7 @@
+{
+  "workstream": "help_desk",
+  "inputs": {
+    "question": "How many vacation days do I have left and how do I request leave?",
+    "employee_id": "E1042"
+  }
+}

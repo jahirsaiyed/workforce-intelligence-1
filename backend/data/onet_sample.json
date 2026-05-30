@@ -1,0 +1,134 @@
+{
+  "version": "O*NET sample subset (bundled for offline/sample mode)",
+  "source": "https://www.onetcenter.org/database.html",
+  "occupations": [
+    {
+      "code": "15-1252.00",
+      "title": "Software Developer",
+      "description": "Design, build, and maintain software applications and systems.",
+      "skills": [
+        {"name": "Programming", "level": 5},
+        {"name": "Software Testing", "level": 4},
+        {"name": "Systems Analysis", "level": 4},
+        {"name": "Problem Solving", "level": 4},
+        {"name": "Critical Thinking", "level": 4},
+        {"name": "Version Control", "level": 4},
+        {"name": "API Design", "level": 4},
+        {"name": "Cloud Computing", "level": 3}
+      ],
+      "knowledge": ["Computers and Electronics", "Engineering and Technology", "Mathematics"]
+    },
+    {
+      "code": "15-2051.00",
+      "title": "Data Scientist",
+      "description": "Analyze large datasets to extract insights using statistics and machine learning.",
+      "skills": [
+        {"name": "Machine Learning", "level": 5},
+        {"name": "Statistics", "level": 5},
+        {"name": "Programming", "level": 4},
+        {"name": "Data Visualization", "level": 4},
+        {"name": "SQL", "level": 4},
+        {"name": "Critical Thinking", "level": 4},
+        {"name": "Communication", "level": 3},
+        {"name": "Cloud Computing", "level": 3}
+      ],
+      "knowledge": ["Mathematics", "Computers and Electronics", "Communications"]
+    },
+    {
+      "code": "15-1211.00",
+      "title": "Data Analyst",
+      "description": "Collect, process, and perform statistical analyses on data.",
+      "skills": [
+        {"name": "SQL", "level": 4},
+        {"name": "Data Visualization", "level": 4},
+        {"name": "Statistics", "level": 4},
+        {"name": "Excel", "level": 4},
+        {"name": "Critical Thinking", "level": 4},
+        {"name": "Communication", "level": 4},
+        {"name": "Programming", "level": 3},
+        {"name": "Business Acumen", "level": 3}
+      ],
+      "knowledge": ["Mathematics", "Economics and Accounting", "Communications"]
+    },
+    {
+      "code": "11-3021.00",
+      "title": "Product Manager",
+      "description": "Plan and oversee product development from concept to launch.",
+      "skills": [
+        {"name": "Product Strategy", "level": 5},
+        {"name": "Communication", "level": 5},
+        {"name": "Stakeholder Management", "level": 4},
+        {"name": "Data Analysis", "level": 4},
+        {"name": "Roadmapping", "level": 4},
+        {"name": "User Research", "level": 3},
+        {"name": "Agile Methodologies", "level": 4},
+        {"name": "Critical Thinking", "level": 4}
+      ],
+      "knowledge": ["Administration and Management", "Communications", "Sales and Marketing"]
+    },
+    {
+      "code": "13-1071.00",
+      "title": "Human Resources Specialist",
+      "description": "Recruit, screen, and place workers; handle HR programs and policy.",
+      "skills": [
+        {"name": "Recruiting", "level": 4},
+        {"name": "Interviewing", "level": 4},
+        {"name": "Communication", "level": 5},
+        {"name": "HR Policy", "level": 4},
+        {"name": "Active Listening", "level": 4},
+        {"name": "Conflict Resolution", "level": 3},
+        {"name": "HRIS Systems", "level": 3},
+        {"name": "Data Analysis", "level": 3}
+      ],
+      "knowledge": ["Personnel and Human Resources", "Administration and Management", "Law and Government"]
+    },
+    {
+      "code": "11-9111.00",
+      "title": "Engineering Manager",
+      "description": "Plan, direct, and coordinate engineering teams and projects.",
+      "skills": [
+        {"name": "Leadership", "level": 5},
+        {"name": "People Management", "level": 5},
+        {"name": "Programming", "level": 3},
+        {"name": "Systems Analysis", "level": 4},
+        {"name": "Stakeholder Management", "level": 4},
+        {"name": "Project Management", "level": 4},
+        {"name": "Communication", "level": 5},
+        {"name": "Strategic Planning", "level": 4}
+      ],
+      "knowledge": ["Administration and Management", "Engineering and Technology", "Personnel and Human Resources"]
+    },
+    {
+      "code": "15-1244.00",
+      "title": "Network and Cloud Engineer",
+      "description": "Design and manage cloud infrastructure and networks.",
+      "skills": [
+        {"name": "Cloud Computing", "level": 5},
+        {"name": "Networking", "level": 4},
+        {"name": "Security", "level": 4},
+        {"name": "Linux", "level": 4},
+        {"name": "Infrastructure as Code", "level": 4},
+        {"name": "Programming", "level": 3},
+        {"name": "Problem Solving", "level": 4},
+        {"name": "Automation", "level": 4}
+      ],
+      "knowledge": ["Computers and Electronics", "Engineering and Technology", "Telecommunications"]
+    },
+    {
+      "code": "13-2011.00",
+      "title": "Financial Analyst",
+      "description": "Evaluate financial data to guide business and investment decisions.",
+      "skills": [
+        {"name": "Financial Modeling", "level": 5},
+        {"name": "Excel", "level": 5},
+        {"name": "Statistics", "level": 4},
+        {"name": "Critical Thinking", "level": 4},
+        {"name": "Communication", "level": 4},
+        {"name": "Business Acumen", "level": 4},
+        {"name": "Data Visualization", "level": 3},
+        {"name": "SQL", "level": 3}
+      ],
+      "knowledge": ["Economics and Accounting", "Mathematics", "Administration and Management"]
+    }
+  ]
+}

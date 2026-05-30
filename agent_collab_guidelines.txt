@@ -1,0 +1,45 @@
+Outline Real Agent Collaboration
+The Agentathon requires genuine multi-agent collaboration, not simple task chaining.
+
+Weak Pattern — Not Acceptable
+Agent A → Agent B → Agent C → Final Output
+This is weak if:
+
+Agents do not talk back to each other
+There is no critique or validation
+There are no retries
+There is no shared state or memory
+Each agent is just a prompt wrapper
+Strong Pattern — Expected
+Planner Agent
+   ↓
+Retriever / Analyst Agent
+   ↓
+Evaluator Agent
+   ↘ if weak evidence: sends revision request back to Analyst
+   ↘ if risk detected: escalates to Risk Agent
+   ↓
+Reporter Agent
+   ↓
+Final Output with evidence, confidence, and limitations
+Strong collaboration includes:
+
+Dynamic task delegation
+Back-and-forth communication
+Agents validating each other’s outputs
+Shared memory or state
+Branching based on confidence or risk
+Retry and recovery behaviour
+Role specialisation with interdependence
+Collaboration Design Checklist
+Your architecture should include at least three of these:
+
+ Planner delegates subtasks based on the input
+ Specialist agent uses data or tools
+ Evaluator critiques the specialist output
+ Agent revises output after critique
+ Risk or safety agent flags unsupported claims
+ Agents write structured messages to shared memory
+ Workflow branches based on confidence score
+ Fallback path activates if data/API fails
+ Final answer includes traceable evidence
